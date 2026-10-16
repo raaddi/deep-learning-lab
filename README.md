@@ -1,4 +1,4 @@
-# Deep Learning and Its Applications — Labs
+#Deeplearning  — laboratory 
 
 Materiały i rozwiązania ćwiczeń do przedmiotu **Uczenie głębokie i jego zastosowania**.
 
