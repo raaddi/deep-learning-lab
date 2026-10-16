@@ -1,0 +1,6 @@
+/01_materialy/
+/NOTATKI.md
+**/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
