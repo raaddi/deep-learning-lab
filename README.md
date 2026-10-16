@@ -2,8 +2,10 @@
 
 Materiały i rozwiązania ćwiczeń do przedmiotu **Uczenie głębokie i jego zastosowania**.
 
-Radosław Lesiewicz
-Nr albumu: 112554
+Radosław Lesiewicz.
+
+Nr albumu: 112554.
+
 wrx107323
 
 ## Laboratorium 1 — środowisko, tensory i gradienty
