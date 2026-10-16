@@ -4,7 +4,7 @@ Materiały i rozwiązania ćwiczeń do przedmiotu **Uczenie głębokie i jego za
 
 ## Laboratorium 1 — środowisko, tensory i gradienty
 
-[Notatnik z rozwiązaniami i wyjaśnieniami](04_laboratoria/Lab01_Srodowisko_tensory_gradient_rozwiazania.ipynb)
+[Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab01_Srodowisko_tensory_gradient_rozwiazania.ipynb)
 
 Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy samodzielnej nauce. Uruchom komórki po kolei i sprawdź, czy rozumiesz zastosowane wzory oraz aktualizacje parametrów.
 
