@@ -3,7 +3,7 @@
 Materiały i rozwiązania ćwiczeń do przedmiotu **Uczenie głębokie i jego zastosowania**.
 
 Autor: [raaddi](https://github.com/raaddi)  
-Repozytorium zawiera moje notatki i rozwiązania, które rozwijam podczas nauki.
+Moje rozwiązania do laboratorium.
 
 ## Laboratorium 1 — środowisko, tensory i gradienty
 
