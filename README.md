@@ -6,6 +6,6 @@ Materiały i rozwiązania ćwiczeń do przedmiotu **Uczenie głębokie i jego za
 
 [Notatnik z rozwiązaniami i wyjaśnieniami](04_laboratoria/Lab01_Srodowisko_tensory_gradient_rozwiazania.ipynb)
 
-Notatnik jest materiałem edukacyjnym przygotowanym z pomocą AI. Przed wykorzystaniem rozwiązań warto samodzielnie przejść przez kod i sprawdzić jego działanie.
+Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy samodzielnej nauce. Uruchom komórki po kolei i sprawdź, czy rozumiesz zastosowane wzory oraz aktualizacje parametrów.
 
 Komórka z California Housing pobiera zbiór danych przy pierwszym uruchomieniu, więc wymaga wtedy internetu. Pozostałe ćwiczenia można uruchomić lokalnie na CPU; GPU jest opcjonalne.
