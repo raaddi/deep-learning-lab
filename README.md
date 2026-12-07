@@ -1,4 +1,4 @@
-#Deeplearning  — laboratory 
+# Deep Learning — laboratory
 
 Materiały i rozwiązania ćwiczeń do przedmiotu **Uczenie głębokie i jego zastosowania**.
 
@@ -18,6 +18,24 @@ Komórka z California Housing pobiera zbiór danych przy pierwszym uruchomieniu,
 
 ## Laboratorium 2 — od perceptronu do MLP
 
-- [Moje rozwiązania z objaśnieniami](laboratoria/Lab02_Perceptron_MLP_rozwiazania.ipynb)
+[Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab02_Perceptron_MLP_rozwiazania.ipynb)
 
-Rozwiązania obejmują NumPy, ręczny backpropagation, Keras i PyTorch. Notebook działa również na CPU; trening w trybie szybkim można włączyć zmienną `DL_FAST=1`.
+Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
+
+Kod działa również na CPU. Krótszy trening można włączyć zmienną `DL_FAST=1`.
+
+## Laboratorium 3 — klasyfikacja, regresja i regularyzacja w Keras
+
+[Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab03_Keras_klasyfikacja_regresja_rozwiazania.ipynb)
+
+Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
+
+Fashion-MNIST i California Housing są pobierane przy pierwszym uruchomieniu, więc wtedy potrzebny jest internet.
+
+## Laboratorium 4 — CNN i transfer learning
+
+[Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab04_CNN_transfer_learning_rozwiazania.ipynb)
+
+Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
+
+Pobranie Fashion-MNIST, CIFAR-10 i wag MobileNetV2 wymaga internetu; trening CNN najlepiej uruchomić na GPU.
