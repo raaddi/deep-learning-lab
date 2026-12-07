@@ -12,7 +12,7 @@ wrx107323
 
 [Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab01_Srodowisko_tensory_gradient_rozwiazania.ipynb)
 
-Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy samodzielnej nauce. Przy wykonaniu rozwiązań wspomagano się sztuczną inteligencją.
+Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
 
 Komórka z California Housing pobiera zbiór danych przy pierwszym uruchomieniu, więc wymaga wtedy internetu. Pozostałe ćwiczenia można uruchomić lokalnie na CPU; GPU jest opcjonalne.
 
