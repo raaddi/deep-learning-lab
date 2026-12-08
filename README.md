@@ -47,3 +47,9 @@ Pobranie Fashion-MNIST, CIFAR-10 i wag MobileNetV2 wymaga internetu; trening CNN
 Notatnik obejmuje trening MLP, analizę metryk, wyciek danych, walidację krzyżową i dobór hiperparametrów. Uruchom komórki po kolei.
 
 California Housing jest pobierany przy pierwszym użyciu; pełny trening i wielokrotna walidacja mogą potrwać dłużej na CPU. Tryb skrócony można włączyć zmienną `DL_FAST=1`.
+
+## Laboratorium 6 — autoenkodery i redukcja wymiarowości
+
+[Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab06_Autoenkodery_redukcja_wymiarowosci_rozwiazania.ipynb)
+
+Notatnik porównuje PCA i autoenkodery, obejmuje klasteryzację, odszumianie oraz wykrywanie anomalii. Uruchom komórki po kolei. Pierwsze uruchomienie pobiera MNIST. Na CPU można włączyć krótszy tryb przez `DL_FAST=1`; wyniki tego trybu są orientacyjne.
