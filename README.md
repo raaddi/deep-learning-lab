@@ -52,4 +52,6 @@ California Housing pobiera się przy pierwszym uruchomieniu, więc wymaga wtedy 
 
 [Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab06_Autoenkodery_redukcja_wymiarowosci_rozwiazania.ipynb)
 
-Notatnik porównuje PCA i autoenkodery, obejmuje klasteryzację, odszumianie oraz wykrywanie anomalii. Uruchom komórki po kolei. Pierwsze uruchomienie pobiera MNIST. Na CPU można włączyć krótszy tryb przez `DL_FAST=1`; wyniki tego trybu są orientacyjne.
+Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
+
+MNIST pobiera się przy pierwszym uruchomieniu, więc wymaga wtedy internetu. Kod działa również na CPU; krótszy trening można włączyć zmienną `DL_FAST=1`.
