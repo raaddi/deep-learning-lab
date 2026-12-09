@@ -44,9 +44,9 @@ Pobranie Fashion-MNIST, CIFAR-10 i wag MobileNetV2 wymaga internetu; trening CNN
 
 [Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab05_PyTorch_tabelaryczne_analiza_wynikow_rozwiazania.ipynb)
 
-Notatnik obejmuje trening MLP, analizę metryk, wyciek danych, walidację krzyżową i dobór hiperparametrów. Uruchom komórki po kolei.
+Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
 
-California Housing jest pobierany przy pierwszym użyciu; pełny trening i wielokrotna walidacja mogą potrwać dłużej na CPU. Tryb skrócony można włączyć zmienną `DL_FAST=1`.
+California Housing pobiera się przy pierwszym uruchomieniu, więc wymaga wtedy internetu. Kod działa również na CPU; krótszy trening można włączyć zmienną `DL_FAST=1`.
 
 ## Laboratorium 6 — autoenkodery i redukcja wymiarowości
 
