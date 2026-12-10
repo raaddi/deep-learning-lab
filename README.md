@@ -12,15 +12,15 @@ wrx107323
 
 [Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab01_Srodowisko_tensory_gradient_rozwiazania.ipynb)
 
-Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
+W notatniku rozwiązuję zadania z tensorów, gradientów i prostych modeli regresyjnych. Komórki uruchamiam po kolei.
 
-Komórka z California Housing pobiera zbiór danych przy pierwszym uruchomieniu, więc wymaga wtedy internetu. Pozostałe ćwiczenia można uruchomić lokalnie na CPU; GPU jest opcjonalne.
+California Housing pobiera się przy pierwszym uruchomieniu, więc wtedy potrzebny jest internet. Pozostałe ćwiczenia działają lokalnie na CPU; GPU jest opcjonalne.
 
 ## Laboratorium 2 — od perceptronu do MLP
 
 [Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab02_Perceptron_MLP_rozwiazania.ipynb)
 
-Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
+W notatniku rozwiązuję zadania z perceptronu, backpropagation i sieci MLP. Są tu przykłady w NumPy, Keras i PyTorch.
 
 Kod działa również na CPU. Krótszy trening można włączyć zmienną `DL_FAST=1`.
 
@@ -28,9 +28,9 @@ Kod działa również na CPU. Krótszy trening można włączyć zmienną `DL_FA
 
 [Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab03_Keras_klasyfikacja_regresja_rozwiazania.ipynb)
 
-Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
+Ćwiczę tu klasyfikację i regresję w Keras oraz sprawdzam wpływ regularyzacji i callbacków. Komórki uruchamiam po kolei.
 
-Fashion-MNIST i California Housing są pobierane przy pierwszym uruchomieniu, więc wtedy potrzebny jest internet.
+Fashion-MNIST i California Housing pobierają się przy pierwszym uruchomieniu, więc wtedy potrzebny jest internet.
 
 ## Laboratorium 4 — CNN i transfer learning
 
