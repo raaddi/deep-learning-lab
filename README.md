@@ -36,22 +36,22 @@ Fashion-MNIST i California Housing pobierają się przy pierwszym uruchomieniu, 
 
 [Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab04_CNN_transfer_learning_rozwiazania.ipynb)
 
-Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
+Trenuję tu sieci CNN, sprawdzam augmentację danych i wykorzystuję MobileNetV2 w transfer learningu. Komórki uruchamiam po kolei.
 
-Pobranie Fashion-MNIST, CIFAR-10 i wag MobileNetV2 wymaga internetu; trening CNN najlepiej uruchomić na GPU.
+Fashion-MNIST, CIFAR-10 i wagi MobileNetV2 pobierają się przy pierwszym użyciu, więc wtedy potrzebny jest internet.
 
 ## Laboratorium 5 — sieci PyTorch dla danych tabelarycznych
 
 [Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab05_PyTorch_tabelaryczne_analiza_wynikow_rozwiazania.ipynb)
 
-Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
+Trenuję MLP na danych tabelarycznych i porównuję go z klasycznymi modelami. Analizuję metryki, wyciek danych oraz walidację krzyżową.
 
-California Housing pobiera się przy pierwszym uruchomieniu, więc wymaga wtedy internetu. Kod działa również na CPU; krótszy trening można włączyć zmienną `DL_FAST=1`.
+California Housing pobiera się przy pierwszym uruchomieniu, więc wtedy potrzebny jest internet. Kod działa również na CPU; krótszy trening można włączyć zmienną `DL_FAST=1`.
 
 ## Laboratorium 6 — autoenkodery i redukcja wymiarowości
 
 [Notatnik z rozwiązaniami i wyjaśnieniami](laboratoria/Lab06_Autoenkodery_redukcja_wymiarowosci_rozwiazania.ipynb)
 
-Notatnik zawiera rozwiązania i wyjaśnienia pomocne przy nauce. Uruchom komórki po kolei.
+Porównuję PCA z autoenkoderami i sprawdzam ich użycie do klasteryzacji, odszumiania oraz wykrywania anomalii. Komórki uruchamiam po kolei.
 
-MNIST pobiera się przy pierwszym uruchomieniu, więc wymaga wtedy internetu. Kod działa również na CPU; krótszy trening można włączyć zmienną `DL_FAST=1`.
+MNIST pobiera się przy pierwszym uruchomieniu, więc wtedy potrzebny jest internet. Kod działa również na CPU; krótszy trening można włączyć zmienną `DL_FAST=1`.
