@@ -22,7 +22,7 @@ California Housing pobiera się przy pierwszym uruchomieniu, więc wtedy potrzeb
 
 W notatniku rozwiązuję zadania z perceptronu, backpropagation i sieci MLP. Są tu przykłady w NumPy, Keras i PyTorch.
 
-Kod działa również na CPU. Krótszy trening można włączyć zmienną `DL_FAST=1`.
+Kod działa również na CPU. Szybszy trening można włączyć zmienną `DL_FAST=1`.
 
 ## Laboratorium 3 — klasyfikacja, regresja i regularyzacja w Keras
 
